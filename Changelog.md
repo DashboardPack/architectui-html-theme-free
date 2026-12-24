@@ -17,6 +17,7 @@ All notable changes to this project will be documented in this file.
 
 - The carousel page shows local pictures. It loaded them from a placeholder service before.
 - The dashboard page no longer loads the Google Maps script. It had no API key, used `http://`, and the page has no map.
+- Five page descriptions said that the components are made with React.
 - The version in the source comment of the pages is taken from `package.json`. It still said 4.7.0.
 
 ### Dependencies
