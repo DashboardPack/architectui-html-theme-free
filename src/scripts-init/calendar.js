@@ -26,6 +26,13 @@ document.addEventListener('DOMContentLoaded', function() {
        right: 'dayGridMonth,timeGridWeek,timeGridDay,listWeek'
      },
      initialDate: '2023-01-12',
+     // Classes for the styles in assets/components/calendar/_calendar.scss. FullCalendar puts the first one
+     // on the calendar, the "+more" popover and a dragged event, the second one on the popover only.
+     scopeClass: 'app-calendar',
+     popoverClass: 'app-calendar-popover',
+     views: {
+       timeGridWeek: { titleFormat: { year: 'numeric', month: 'short', day: 'numeric' } } // "Jan 8 – 14, 2023"
+     },
      navLinks: true, // can click day/week names to navigate views
      editable: true,
      dayMaxEvents: true, // allow "more" link when too many events

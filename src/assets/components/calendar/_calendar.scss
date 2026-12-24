@@ -1,6 +1,7 @@
 // FullCalendar 7 brings its own styles (see scripts-init/calendar.js). Its class names are generated,
-// so the colors are set with its variables.
-#calendar {
+// so the colors are set with its variables. The classes come from the scopeClass and popoverClass options:
+// the "+more" popover and a dragged event are children of <body>, outside of #calendar.
+.app-calendar {
   --fc-classic-primary: #{$primary};
   --fc-classic-event: #{$primary};
   --fc-classic-button: #{$primary};
@@ -10,4 +11,21 @@
   --fc-classic-button-outline: #{rgba($primary, .5)};
   --fc-classic-foreground: #{$body-color};
   --fc-classic-border: #{$border-color};
+
+  // The theme switches the outline of links and buttons off, so the keyboard focus needs a ring
+  a:focus-visible,
+  button:focus-visible {
+    box-shadow: 0 0 0 .2rem rgba($primary, .5);
+  }
+
+  // Keeps the ring above the next button of the group
+  button:focus-visible {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+// Above .app-main (8), below the header (10)
+.app-calendar-popover {
+  z-index: 9;
 }
