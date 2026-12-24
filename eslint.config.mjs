@@ -11,5 +11,13 @@ export default [
     rules: {
       "semi": "error"
     }
+  },
+  {
+    // Vite serves these files to the browser, where the names of Node.js and webpack do not exist
+    files: ["src/**/*.js"],
+    ignores: ["src/pages.js"],
+    rules: {
+      "no-restricted-globals": ["error", "module", "require", "exports", "process", "global", "__dirname", "__filename"]
+    }
   }
 ];
