@@ -7,10 +7,13 @@ All notable changes to this project will be documented in this file.
 ### Added
 
 - The download contains the finished pages in `architectui-html-free/`. They open with a double click, without Node.js and without a web server: the build writes a normal script tag instead of a module script.
+  This works while the script is one file. If you split it, for example with a dynamic `import()`, the build prints a warning and the pages keep module scripts, which need a web server.
+- `npm run lint` reports names in the browser scripts that only exist in Node.js or webpack, such as `module`.
 
 ### Changed
 
-- FullCalendar 6 to 7. The five `@fullcalendar/*` packages are replaced by `fullcalendar` and `temporal-polyfill`. If you added your own styles for the calendar: the `.fc-*` class names no longer exist, use the `--fc-classic-*` variables as in `src/assets/components/calendar/_calendar.scss`.
+- FullCalendar 6 to 7. The five `@fullcalendar/*` packages are replaced by `fullcalendar` and `temporal-polyfill`. If you added your own styles for the calendar: the `.fc-*` class names no longer exist. Use the `--fc-classic-*` variables as in `src/assets/components/calendar/_calendar.scss`.
+  The list behind "+3 more" is now a child of `<body>`, so styles on `#calendar` do not reach it. The options `scopeClass` and `popoverClass` in `src/scripts-init/calendar.js` give it the classes that set its colors and its place above the page.
 - The calendar buttons and events use the primary color of the theme. About 1,400 lines of old calendar styles are gone.
 
 ### Fixed
@@ -18,6 +21,15 @@ All notable changes to this project will be documented in this file.
 - The carousel page shows local pictures. It loaded them from a placeholder service before.
 - The dashboard page no longer loads the Google Maps script. It had no API key, used `http://`, and the page has no map.
 - Five page descriptions said that the components are made with React.
+- The chart page draws all four charts of the tab "Lines & Bars Charts". Three of them stayed empty.
+- On phones the user menu in the header opens below the header. Two of its four entries were above the screen.
+- The user menu in the header and the previous and next buttons of the carousels work with the keyboard.
+- The menu button in the card "Header Menu" on the page Scrollable opens its menu.
+- Open dropdown menus are no longer hidden from screen readers.
+- 22 icons in the page templates stayed blank, because they belong to Linearicons, which the styles do not include. They are Pe7 icons now.
+- The tooltip messages on the page Form Validation appear at their fields, not below the card.
+- The page Cards marks its first tab as selected.
+- `npm run start` no longer causes the script error "module is not defined" on every page.
 - The version in the source comment of the pages is taken from `package.json`. It still said 4.7.0.
 
 ### Dependencies
@@ -486,7 +498,6 @@ Comprehensive update of the entire toolchain to the very latest releases on npm.
 ## [4.0.0] - 2023-10-17
 
 ### Changed
-- Migrated to React v18
 - Upgraded all dependencies
 
 ## [3.1.0] - 2022-08-22

@@ -13,6 +13,7 @@ ArchitectUI is a **Modern Clean Responsive HTML Bootstrap 5 Admin UI Dashboard T
 - **Finished pages in the download**: unzip and open `architectui-html-free/index.html`. No Node.js and no web server needed to look at the template.
 - **FullCalendar 7** in the calendar demo, in the colors of the theme.
 - **Local carousel pictures**, and no more Google Maps script without a key on the dashboard page.
+- **Repairs**: empty charts, blank icons, the user menu on phones, and keyboard use of the user menu and the carousels.
 - **All dependencies updated**, `npm audit` reports 0 vulnerabilities.
 
 See [Changelog.md](Changelog.md) for all releases.
@@ -54,7 +55,7 @@ To create a production optimized build run the command below:
 npm run build
 ```
 
-This creates the production-ready `architectui-html-free` folder. To preview that build locally, run:
+This creates the production-ready `architectui-html-free` folder. The pages also open from disk, as long as the script is one file. If you split it, for example with a dynamic `import()`, the build prints a warning and the pages need a web server. To preview that build locally, run:
 
 ```bash
 npm run preview
@@ -80,7 +81,7 @@ npm run preview
 - ✅ **Navigation Systems** - Multiple menu styles
 - ✅ **Card Components** - Flexible content containers
 - ✅ **Button Variants** - Extensive button library
-- ✅ **Icon Libraries** - FontAwesome 7, PE7, Linearicons
+- ✅ **Icon Libraries** - FontAwesome 7, PE7
 - ✅ **Animation Support** - Smooth transitions and effects
 
 ### **Developer Benefits**
@@ -126,7 +127,7 @@ This version includes breaking improvements. For existing projects:
 - **v4.4.0** (2025-11-17) - Real Google Maps integration, improved UX
 - **v4.3.0** (2025-09-17) - FontAwesome 7 upgrade, complete dependency refresh
 - **v4.2.0** (2025-06-20) - Complete modernization, SASS future-proofing
-- **v4.0.0** (2023-10-17) - React v18 migration, dependency upgrades
+- **v4.0.0** (2023-10-17) - Dependency upgrades
 - **v3.1.0** (2022-08-22) - Library updates
 - **v3.0.0** (2022-04-05) - WebPack v5 migration
 - **v2.0.0** (2021-09-07) - Bootstrap v5 migration
