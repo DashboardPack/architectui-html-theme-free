@@ -2,6 +2,7 @@
 // so the colors are set with its variables.
 #calendar {
   --fc-classic-primary: #{$primary};
+  --fc-classic-event: #{$primary};
   --fc-classic-button: #{$primary};
   --fc-classic-button-border: #{$primary};
   --fc-classic-button-strong: #{shade-color($primary, 20%)};
