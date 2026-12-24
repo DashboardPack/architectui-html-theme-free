@@ -73,12 +73,15 @@ export function pageHtmlFiles(root = defaultRoot) {
 }
 
 export function renderPages({ root = defaultRoot } = {}) {
+  const { version } = JSON.parse(fs.readFileSync(path.resolve(root, "package.json"), "utf8"));
+
   registerPartials(root);
 
   loadPages(root).forEach((page) => {
     const template = Handlebars.compile(fs.readFileSync(path.resolve(root, page.template), "utf8"));
     const output = path.resolve(root, page.output.replace(/^\.\//, ""));
     const html = template({
+      version,
       htmlWebpackPlugin: {
         options: page.content,
       },

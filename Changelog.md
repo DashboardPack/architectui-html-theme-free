@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.10.0] - 2026-12-24
+
+### Added
+
+- The download contains the finished pages in `architectui-html-free/`. They open with a double click, without Node.js and without a web server: the build writes a normal script tag instead of a module script.
+
+### Changed
+
+- FullCalendar 6 to 7. The five `@fullcalendar/*` packages are replaced by `fullcalendar` and `temporal-polyfill`. If you added your own styles for the calendar: the `.fc-*` class names no longer exist, use the `--fc-classic-*` variables as in `src/assets/components/calendar/_calendar.scss`.
+- The calendar buttons and events use the primary color of the theme. About 1,400 lines of old calendar styles are gone.
+
+### Fixed
+
+- The carousel page shows local pictures. It loaded them from a placeholder service before.
+- The dashboard page no longer loads the Google Maps script. It had no API key, used `http://`, and the page has no map.
+- The version in the source comment of the pages is taken from `package.json`. It still said 4.7.0.
+
+### Dependencies
+
+- Chart.js 4.6.3, jQuery 4.1.0, FullCalendar 7.2.0, `@kurkle/color` 0.6.6, Vite 8.4.6, Sass 1.109.0 and ESLint 10.17.0.
+- minimatch 11.0.22 and cross-spawn 7.1.2 in the lockfile close all open security reports. `npm audit` reports 0 vulnerabilities (before: 1 critical, 1 low, both only in the development tools).
+- Sass stays on 1.x because Vite 8 does not support Sass 2 yet.
+
 ## [4.9.3] - 2026-11-16
 
 ### Dependencies
