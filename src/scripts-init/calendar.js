@@ -3,18 +3,23 @@
  * @see https://fullcalendar.io/docs
  */
 
-import { Calendar } from '@fullcalendar/core';
-import interactionPlugin from '@fullcalendar/interaction';
-import dayGridPlugin from '@fullcalendar/daygrid';
-import timeGridPlugin from '@fullcalendar/timegrid';
-import listPlugin from '@fullcalendar/list';
+import { Calendar } from 'fullcalendar';
+import interactionPlugin from 'fullcalendar/interaction';
+import dayGridPlugin from 'fullcalendar/daygrid';
+import timeGridPlugin from 'fullcalendar/timegrid';
+import listPlugin from 'fullcalendar/list';
+import classicTheme from 'fullcalendar/themes/classic';
+
+import 'fullcalendar/skeleton.css';
+import 'fullcalendar/themes/classic/theme.css';
+import 'fullcalendar/themes/classic/palette.css';
 
 document.addEventListener('DOMContentLoaded', function() {
   const calendarEl = document.getElementById('calendar');
 
  if (calendarEl != undefined) {
    const calendar = new Calendar(calendarEl, {
-     plugins: [ interactionPlugin, dayGridPlugin, timeGridPlugin, listPlugin ],
+     plugins: [ interactionPlugin, dayGridPlugin, timeGridPlugin, listPlugin, classicTheme ],
      headerToolbar: {
        left: 'prev,next today',
        center: 'title',
@@ -76,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function() {
        },
        {
          title: 'Click for Google',
-         url: 'http://google.com/',
+         url: 'https://google.com/',
          start: '2023-01-28'
        }
      ]
