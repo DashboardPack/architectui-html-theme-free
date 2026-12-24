@@ -27,6 +27,7 @@ All notable changes to this project will be documented in this file.
 - The menu button in the card "Header Menu" on the page Scrollable opens its menu.
 - Open dropdown menus are no longer hidden from screen readers.
 - 22 icons in the page templates stayed blank, because they belong to Linearicons, which the styles do not include. They are Pe7 icons now.
+- Tabs in a card header stay in one row on tablets and desktops. The title wraps when space is short.
 - The tooltip messages on the page Form Validation appear at their fields, not below the card.
 - The page Cards marks its first tab as selected.
 - `npm run start` no longer causes the script error "module is not defined" on every page.
