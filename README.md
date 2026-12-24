@@ -31,7 +31,7 @@ The [download](https://dashboardpack.com/theme-details/architectui-html-dashboar
 A copy from GitHub has only the source files. Build it once (see below) to get this folder.
 
 ### Installation
-To change the template you need Node.js 22.15 or newer. Node.js LTS is on https://nodejs.org/en/download/
+To change the template you need Node.js 22.18 or newer. Node.js LTS is on https://nodejs.org/en/download/
 
 Install the dependencies in the folder of the template:
 

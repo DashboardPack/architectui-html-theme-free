@@ -24,6 +24,7 @@ All notable changes to this project will be documented in this file.
 - Chart.js 4.6.3, jQuery 4.1.0, FullCalendar 7.2.0, `@kurkle/color` 0.6.6, Vite 8.4.6, Sass 1.109.0 and ESLint 10.17.0.
 - minimatch 11.0.22 and cross-spawn 7.1.2 in the lockfile close all open security reports. `npm audit` reports 0 vulnerabilities (before: 1 critical, 1 low, both only in the development tools).
 - Sass stays on 1.x because Vite 8 does not support Sass 2 yet.
+- Node.js 22.18 or newer is needed to build (before: 22.15), because a package used by ESLint requires it.
 
 ## [4.9.3] - 2026-11-16
 
