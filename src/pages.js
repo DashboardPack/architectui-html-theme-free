@@ -241,7 +241,7 @@ const pages = [
         content: {
             title: 'Form Validation',
             description: 'Inline validation is very easy to implement using the Architect Framework.',
-            heading_icon: 'lnr-picture text-danger'
+            heading_icon: 'pe-7s-note text-danger'
         },
         template: './src/DemoPages/forms/elements/validation.hbs'
     },
