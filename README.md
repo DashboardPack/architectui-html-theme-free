@@ -1,55 +1,22 @@
 # ArchitectUI Bootstrap 5 jQuery/HTML Theme FREE
 ## Made with love by DashboardPack.com
 
-[![npm version](https://img.shields.io/badge/version-4.9.3-blue.svg)](https://github.com/DashboardPack/architectui-html-theme-free)
+[![npm version](https://img.shields.io/badge/version-4.10.0-blue.svg)](https://github.com/DashboardPack/architectui-html-theme-free)
 [![Dependencies](https://img.shields.io/badge/dependencies-up%20to%20date-brightgreen.svg)](package.json)
 [![Security](https://img.shields.io/badge/runtime%20security-0%20vulnerabilities-brightgreen.svg)](package.json)
 [![SASS](https://img.shields.io/badge/SASS-modernized-purple.svg)](src/assets/)
 
 ArchitectUI is a **Modern Clean Responsive HTML Bootstrap 5 Admin UI Dashboard Template**. It is used by thousands of developers to build SaaS and various other admin panels for web apps. This version hosted on Github is for preview only. It has a limited functionality in comparison to [Pro version](https://dashboardpack.com/theme-details/architectui-dashboard-html-pro/?utm_source=github&utm_medium=readme&utm_campaign=architectui-html-upgrade&utm_content=intro-link) yet it comes with unlimited color schemes and flexibility unmatched to most other Premium admin dashboards.
 
-## What's New
+## What's New in 4.10
 
-### **⚡ Vite Tooling Migration**
-- **Webpack replaced with Vite 8** for faster dev startup and a smaller build-tool dependency graph.
-- **Custom Handlebars page renderer** keeps the existing 26 demo pages and layout partials intact.
-- **0 npm audit vulnerabilities** after removing the old webpack-dev-server/tooling chain.
-- **Explicit jQuery globals** replace webpack's `ProvidePlugin`/`expose-loader` behavior.
+- **Finished pages in the download**: unzip and open `architectui-html-free/index.html`. No Node.js and no web server needed to look at the template.
+- **FullCalendar 7** in the calendar demo, in the colors of the theme.
+- **Local carousel pictures**, and no more Google Maps script without a key on the dashboard page.
+- **Repairs**: empty charts, blank icons, the user menu on phones, and keyboard use of the user menu and the carousels.
+- **All dependencies updated**, `npm audit` reports 0 vulnerabilities.
 
-### **📦 Dependency Refresh**
-- **Vite 8.3**, **Sass 1.105**, **ESLint 10.12**, **FontAwesome 7.3.1**
-- Removed unused build packages including Babel, webpack loaders/plugins, `webpack-cli`, and `webpack-dev-server`
-- Removed unused runtime dependencies
-
-> **Requires Node.js 22.15+**.
-
-See [CHANGELOG.md](Changelog.md) for historical release details.
-
-## Earlier Release: v4.2.0
-
-### 🚀 **Complete Modernization**
-- **Latest Dependencies** - All npm packages updated to current versions
-- **Future-Proof SASS** - Modern `@use` syntax, zero deprecation warnings
-- **Enhanced Security** - Zero vulnerabilities detected
-- **Modern Tooling** - ESLint v9, Webpack 5.99, latest build tools
-
-### 🗺️ **Maps Component** (Updated in v4.4.0)
-- **Real Google Maps** - Fully interactive maps with actual map data
-- **Free to Use** - No API key required, uses Google's iframe embed system
-- **5 Global Locations** - Tokyo, New York, London, Paris, San Francisco
-- **Professional Quality** - All standard Google Maps features included
-
-### 📦 **Performance Improvements**
-- **Fast Dev Server** - Vite-powered local development
-- **Optimized Production Build** - Minified JS/CSS with generated multi-page HTML
-- **Clean Asset Loading** - Static template images and favicon served in dev and copied in production
-- **Better Caching** - Improved asset loading and browser caching
-
-### 🔧 **Developer Experience**
-- **Vite 8** - Modern development server and production bundler
-- **ESLint 10** - Latest linting with flat configuration format
-- **Clean Development** - Professional console output without noise
-- **Security First** - All dependencies audited and updated
+See [Changelog.md](Changelog.md) for all releases.
 
 ## PRO Version Available [here](https://dashboardpack.com/theme-details/architectui-dashboard-html-pro/?utm_source=github&utm_medium=readme&utm_campaign=architectui-html-upgrade&utm_content=pro-banner) 🏆
 
@@ -59,18 +26,21 @@ See [CHANGELOG.md](Changelog.md) for historical release details.
 
 ## 🚀 Quick Start
 
+### Look at the pages
+The [download](https://dashboardpack.com/theme-details/architectui-html-dashboard-free/) contains the finished pages. Unzip it and open `architectui-html-free/index.html` in your browser. To publish them, upload the contents of `architectui-html-free/` to any web host or subfolder.
+
+A copy from GitHub has only the source files. Build it once (see below) to get this folder.
+
 ### Installation
-Download and Uncompress the theme package archive in your desired folder location.
+To change the template you need Node.js 22.18 or newer. Node.js LTS is on https://nodejs.org/en/download/
 
-Download and install Node.js LTS from https://nodejs.org/en/download/
-
-Install the app dependencies by running the following command in the command line inside the folder root where you have unzipped the theme package archive.
+Install the dependencies in the folder of the template:
 
 ```bash
-npm install
+npm ci
 ```
 
-After npm finishes installing the modules from package.json you can go ahead and start the application. To do so, run the command below.
+Then start the development server:
 
 ```bash
 npm run start
@@ -85,7 +55,7 @@ To create a production optimized build run the command below:
 npm run build
 ```
 
-This creates the production-ready `architectui-html-free` folder. To preview that build locally, run:
+This creates the production-ready `architectui-html-free` folder. The pages also open from disk, as long as the script is one file. If you split it, for example with a dynamic `import()`, the build prints a warning and the pages need a web server. To preview that build locally, run:
 
 ```bash
 npm run preview
@@ -95,11 +65,12 @@ npm run preview
 
 ### **Modern Technology Stack**
 - **Bootstrap 5.3.9** - Latest version with all features
-- **jQuery 4.0.0** - Major modernization release
-- **Chart.js 4.5.1** - Beautiful data visualizations
+- **jQuery 4.1** - For the menu and the demo scripts
+- **Chart.js 4.6** - Beautiful data visualizations
+- **FullCalendar 7.2** - Month, week, day and list views
 - **FontAwesome 7.3.1** - Latest icon library version
-- **Sass 1.105.1** - Modern CSS preprocessing
-- **Vite 8.3.4** - Modern build tooling
+- **Sass 1.109** - Modern CSS preprocessing
+- **Vite 8.4** - Modern build tooling
 
 ### **Components & Features**
 - ✅ **Responsive Design** - Mobile-first approach
@@ -110,7 +81,7 @@ npm run preview
 - ✅ **Navigation Systems** - Multiple menu styles
 - ✅ **Card Components** - Flexible content containers
 - ✅ **Button Variants** - Extensive button library
-- ✅ **Icon Libraries** - FontAwesome 7, PE7, Linearicons
+- ✅ **Icon Libraries** - FontAwesome 7, PE7
 - ✅ **Animation Support** - Smooth transitions and effects
 
 ### **Developer Benefits**
@@ -130,7 +101,7 @@ architectui-html-theme-free/
 │   ├── layout/           # Layout components
 │   └── scripts-init/     # JavaScript modules
 ├── scripts/              # Page rendering utilities
-├── architectui-html-free/ # Production build output
+├── architectui-html-free/ # Finished pages (in the download; created by npm run build)
 ├── package.json          # Dependencies and scripts
 └── vite.config.mjs       # Build configuration
 ```
@@ -144,6 +115,7 @@ This version includes breaking improvements. For existing projects:
 4. **Test your maps** - new implementation may require updates
 
 ## **Version History**
+- **v4.10.0** (2026-12-24) - Finished pages in the download, FullCalendar 7, local carousel pictures, dependency refresh
 - **v4.9.3** (2026-11-16) - Dependency refresh: Bootstrap 5.3.9, Chart.js 4.6, FullCalendar 6.1.22
 - **v4.9.2** (2026-10-08) - Fixed collapsed desktop sidebar badge rendering
 - **v4.9.1** (2026-10-08) - Modernized default theme surfaces, shadows, focus states, and navigation polish
@@ -155,7 +127,7 @@ This version includes breaking improvements. For existing projects:
 - **v4.4.0** (2025-11-17) - Real Google Maps integration, improved UX
 - **v4.3.0** (2025-09-17) - FontAwesome 7 upgrade, complete dependency refresh
 - **v4.2.0** (2025-06-20) - Complete modernization, SASS future-proofing
-- **v4.0.0** (2023-10-17) - React v18 migration, dependency upgrades
+- **v4.0.0** (2023-10-17) - Dependency upgrades
 - **v3.1.0** (2022-08-22) - Library updates
 - **v3.0.0** (2022-04-05) - WebPack v5 migration
 - **v2.0.0** (2021-09-07) - Bootstrap v5 migration

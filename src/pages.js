@@ -140,7 +140,7 @@ const pages = [
         output: './components-tooltips-popovers.html',
         content: {
             title: 'Tooltips & Popovers',
-            description: 'These React components are used to add interaction or extra information for your app\'s content.',
+            description: 'These components are used to add interaction or extra information for your app\'s content.',
             heading_icon: 'pe-7s-note2 icon-gradient bg-happy-fisher'
         },
         template: './src/DemoPages/components/tooltips-popovers.hbs'
@@ -149,7 +149,7 @@ const pages = [
         output: './components-carousel.html',
         content: {
             title: 'Carousels & Slideshows',
-            description: 'Create easy and beautiful slideshows with these React components.',
+            description: 'Create easy and beautiful slideshows with these components.',
             heading_icon: 'pe-7s-album icon-gradient bg-sunny-morning'
         },
         template: './src/DemoPages/components/carousel.hbs'
@@ -158,7 +158,7 @@ const pages = [
         output: './components-calendar.html',
         content: {
             title: 'Calendar',
-            description: 'Calendars are used in a lot of apps. We thought to include one for React.',
+            description: 'Calendars are used in a lot of apps. This one is FullCalendar 7, with month, week, day and list views.',
             heading_icon: 'pe-7s-car icon-gradient bg-warm-flame'
         },
         template: './src/DemoPages/components/calendar.hbs'
@@ -222,7 +222,7 @@ const pages = [
         output: './forms-controls.html',
         content: {
             title: 'Form Controls',
-            description: 'Wide selection of forms controls, using the Bootstrap 5 code base, but built with React.',
+            description: 'Wide selection of forms controls, using the Bootstrap 5 code base.',
             heading_icon: 'pe-7s-display1 icon-gradient bg-premium-dark'
         },
         template: './src/DemoPages/forms/elements/controls.hbs'
@@ -241,7 +241,7 @@ const pages = [
         content: {
             title: 'Form Validation',
             description: 'Inline validation is very easy to implement using the Architect Framework.',
-            heading_icon: 'lnr-picture text-danger'
+            heading_icon: 'pe-7s-note text-danger'
         },
         template: './src/DemoPages/forms/elements/validation.hbs'
     },
@@ -252,7 +252,7 @@ const pages = [
         output: './charts-chartjs.html',
         content: {
             title: 'ChartJS',
-            description: 'Huge selection of charts created with the React ChartJS Plugin',
+            description: 'Charts created with Chart.js.',
             heading_icon: 'pe-7s-bandaid icon-gradient bg-amy-crisp'
         },
         template: './src/DemoPages/charts/chartjs.hbs'

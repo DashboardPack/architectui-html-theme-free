@@ -104,13 +104,48 @@ function copyTemplateAssets() {
   };
 }
 
+// Browsers refuse module scripts and "crossorigin" files on pages opened from disk (file://).
+// The whole script is one file, so it works as a normal deferred script, and a double click on
+// index.html is enough to look at the template. As soon as the script is split into several files,
+// for example by a dynamic import(), it has to stay a module script.
+function openFromDisk() {
+  return {
+    name: "open-from-disk",
+    enforce: "post",
+    generateBundle: {
+      order: "post",
+      handler(_options, bundle) {
+        const files = Object.values(bundle);
+        const isSplit = files.some(
+          (file) => file.type === "chunk" && (file.imports.length || file.dynamicImports.length || file.exports.length),
+        );
+
+        if (isSplit) {
+          this.warn("The script is split into several files. The pages keep module scripts and need a web server.");
+          return;
+        }
+
+        for (const file of files) {
+          if (file.type === "chunk") {
+            file.code = `(function(){${file.code}\n})();\n`;
+          } else if (file.fileName.endsWith(".html")) {
+            file.source = String(file.source)
+              .replace(/<script type="module" crossorigin /g, "<script defer ")
+              .replace(/<link rel="stylesheet" crossorigin /g, '<link rel="stylesheet" ');
+          }
+        }
+      },
+    },
+  };
+}
+
 renderPages({ root: __dirname });
 
 export default defineConfig({
   appType: "mpa",
   base: "./",
   publicDir: false,
-  plugins: [architectuiPages(), copyTemplateAssets()],
+  plugins: [architectuiPages(), copyTemplateAssets(), openFromDisk()],
   server: {
     port: 8080,
   },

@@ -1,6 +1,6 @@
 {
   "name": "architectui-html-free",
-  "version": "4.9.3",
+  "version": "4.10.0",
   "description": "ArchitectUI - Free Bootstrap 5 Admin Dashboard Template",
   "author": "DashboardPack.com",
   "homepage": "https://dashboardpack.com",
@@ -19,29 +19,26 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "@fullcalendar/core": "^6.1.22",
-    "@fullcalendar/daygrid": "^6.1.22",
-    "@fullcalendar/interaction": "^6.1.22",
-    "@fullcalendar/list": "^6.1.22",
-    "@fullcalendar/timegrid": "^6.1.22",
-    "@kurkle/color": "^0.6.5",
+    "@kurkle/color": "^0.6.6",
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.9",
-    "chart.js": "^4.6.1",
-    "jquery": "^4.0.0",
+    "chart.js": "^4.6.3",
+    "fullcalendar": "^7.2.0",
+    "jquery": "^4.1.0",
     "metismenu": "^3.1.0",
     "pe7-icon": "^1.0.4",
     "perfect-scrollbar": "^1.5.6",
+    "temporal-polyfill": "^1.0.9",
     "toastr": "^2.1.4"
   },
   "devDependencies": {
     "animate-sass": "^0.8.2",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "handlebars": "^4.7.10",
-    "sass": "^1.108.2",
-    "vite": "^8.3.8"
+    "sass": "^1.109.0",
+    "vite": "^8.4.6"
   },
   "engines": {
-    "node": ">=22.15.0"
+    "node": ">=22.18.0"
   }
 }

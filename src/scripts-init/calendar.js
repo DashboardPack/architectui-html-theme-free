@@ -3,24 +3,36 @@
  * @see https://fullcalendar.io/docs
  */
 
-import { Calendar } from '@fullcalendar/core';
-import interactionPlugin from '@fullcalendar/interaction';
-import dayGridPlugin from '@fullcalendar/daygrid';
-import timeGridPlugin from '@fullcalendar/timegrid';
-import listPlugin from '@fullcalendar/list';
+import { Calendar } from 'fullcalendar';
+import interactionPlugin from 'fullcalendar/interaction';
+import dayGridPlugin from 'fullcalendar/daygrid';
+import timeGridPlugin from 'fullcalendar/timegrid';
+import listPlugin from 'fullcalendar/list';
+import classicTheme from 'fullcalendar/themes/classic';
+
+import 'fullcalendar/skeleton.css';
+import 'fullcalendar/themes/classic/theme.css';
+import 'fullcalendar/themes/classic/palette.css';
 
 document.addEventListener('DOMContentLoaded', function() {
   const calendarEl = document.getElementById('calendar');
 
  if (calendarEl != undefined) {
    const calendar = new Calendar(calendarEl, {
-     plugins: [ interactionPlugin, dayGridPlugin, timeGridPlugin, listPlugin ],
+     plugins: [ interactionPlugin, dayGridPlugin, timeGridPlugin, listPlugin, classicTheme ],
      headerToolbar: {
        left: 'prev,next today',
        center: 'title',
        right: 'dayGridMonth,timeGridWeek,timeGridDay,listWeek'
      },
      initialDate: '2023-01-12',
+     // Classes for the styles in assets/components/calendar/_calendar.scss. FullCalendar puts the first one
+     // on the calendar, the "+more" popover and a dragged event, the second one on the popover only.
+     scopeClass: 'app-calendar',
+     popoverClass: 'app-calendar-popover',
+     views: {
+       timeGridWeek: { titleFormat: { year: 'numeric', month: 'short', day: 'numeric' } } // "Jan 8 – 14, 2023"
+     },
      navLinks: true, // can click day/week names to navigate views
      editable: true,
      dayMaxEvents: true, // allow "more" link when too many events
@@ -76,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function() {
        },
        {
          title: 'Click for Google',
-         url: 'http://google.com/',
+         url: 'https://google.com/',
          start: '2023-01-28'
        }
      ]

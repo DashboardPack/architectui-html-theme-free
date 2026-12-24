@@ -199,6 +199,13 @@
 
   }
 
+  // The header has a backdrop-filter, so "fixed" is measured from the header and not from the screen:
+  // place its menus below the opened header bar
+  .app-header .dropdown-menu {
+    top: $app-header-height * 2 + 30 !important;
+    transform: none !important;
+  }
+
   .popover {
     max-width: initial;
     .arrow {

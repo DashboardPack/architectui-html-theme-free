@@ -42,6 +42,13 @@
   a {
     text-transform: none;
   }
+
+  // The title wraps when space is short, not the buttons
+  .nav {
+    @include media-breakpoint-up(sm) {
+      flex-wrap: nowrap;
+    }
+  }
 }
 
 .btn-actions-pane-left {
@@ -104,6 +111,18 @@
       display: flex;
       align-items: center;
       white-space: nowrap;
+    }
+
+    // As in .btn-actions-pane-right: the title wraps, not the tabs
+    @include media-breakpoint-up(sm) {
+      .nav {
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+      }
+
+      .card-header-title {
+        white-space: normal;
+      }
     }
   }
 
