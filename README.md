@@ -1,7 +1,7 @@
 # ArchitectUI Bootstrap 5 jQuery/HTML Theme FREE
 ## Made with love by DashboardPack.com
 
-[![npm version](https://img.shields.io/badge/version-4.10.0-blue.svg)](https://github.com/DashboardPack/architectui-html-theme-free)
+[![npm version](https://img.shields.io/badge/version-4.10.1-blue.svg)](https://github.com/DashboardPack/architectui-html-theme-free)
 [![Dependencies](https://img.shields.io/badge/dependencies-up%20to%20date-brightgreen.svg)](package.json)
 [![Security](https://img.shields.io/badge/runtime%20security-0%20vulnerabilities-brightgreen.svg)](package.json)
 [![SASS](https://img.shields.io/badge/SASS-modernized-purple.svg)](src/assets/)
@@ -115,6 +115,7 @@ This version includes breaking improvements. For existing projects:
 4. **Test your maps** - new implementation may require updates
 
 ## **Version History**
+- **v4.10.1** (2026-12-28) - The calendar opens on the current month
 - **v4.10.0** (2026-12-24) - Finished pages in the download, FullCalendar 7, local carousel pictures, dependency refresh
 - **v4.9.3** (2026-11-16) - Dependency refresh: Bootstrap 5.3.9, Chart.js 4.6, FullCalendar 6.1.22
 - **v4.9.2** (2026-10-08) - Fixed collapsed desktop sidebar badge rendering

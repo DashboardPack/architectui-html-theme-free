@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.10.1] - 2026-12-28
+
+### Fixed
+
+- The calendar page opens on the current month. It always opened on January 2023. The sample events move along week by week, so the month is never empty. For your own events, change the option `events` in `src/scripts-init/calendar.js`.
+
 ## [4.10.0] - 2026-12-24
 
 ### Added
